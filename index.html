@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>HTML FORms</h1>
+
+    <form>
+      <input
+        type="text"
+        name="username"
+        id=""
+        placeholder="Enter Your name"
+        required
+      />
+      <input
+        type="text"
+        name="cnic"
+        id=""
+        placeholder="Enter Your CNIC"
+        required
+      />
+      <br />
+      <input type="number" name="age" id="" min="0" max="25" required />
+      <input type="password" name="password" id="" required />
+      <input type="date" name="dob" id="" />
+      <input type="datetime-local" name="" id="" />
+      <input type="email" name="" id="" />
+      <input type="month" name="" id="" />
+      <input type="week" name="" id="" />
+      <input type="range" name="" id="" />
+
+      <label for="">Male</label>
+      <input type="radio" name="gender" id="" />
+      <label for="">Female</label>
+      <input type="radio" name="gender" id="" />
+      <input type="checkbox" name="" id="" />
+
+      <select name="accessories" id="" required>
+        <option value="">Select an Option</option>
+        <option value="Samsung">Samsung</option>
+        <option value="HR">Human Resource</option>
+        <option value="Ryzen 7">Ryzen 7</option>
+      </select>
+
+      <button type="submit">Save</button>
+    </form>
+
+    <!-- Tables - ROws and Columns -->
+
+    <table>
+      <thead>
+        <tr>
+          <th>Emp ID</th>
+          <th>Emp Name</th>
+          <th>Emp Dept</th>
+          <th>Emp Salary</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td rowspan="2">1</td>
+          <td colspan="2">Asad</td>
+          <td>656565</td>
+        </tr>
+        <tr>
+            <td>Kashan</td>
+            <td>IT</td>
+            <td>87889</td>
+        </tr>
+      </tbody>
+
+      <tfoot>
+        <tr>
+            <td>Total</td>
+            <td>45000</td>
+        </tr>
+      </tfoot>
+    </table>
+  </body>
+</html>
